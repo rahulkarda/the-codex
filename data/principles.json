@@ -2900,6 +2900,22 @@
       "origin": "Robert A. Bjork, term coined in 'Memory and Metamemory Considerations in the Training of Human Beings' (1994); developed further in Bjork & Bjork, 'Making Things Hard on Yourself, but in a Good Way' (2011)."
     },
     {
+      "id": "distributed-practice",
+      "name": "Distributed Practice",
+      "category": "Learning",
+      "tags": [
+        "memory",
+        "study strategy",
+        "retention"
+      ],
+      "oneLiner": "Spreading learning over multiple short sessions significantly enhances long-term retention compared to cramming.",
+      "description": "Distributed practice, also known as the spacing effect, involves spacing out study or practice sessions over time rather than attempting to learn all material in one intensive session. This approach leverages the brain's natural consolidation processes and reduces cognitive overload, leading to more durable memory traces. It consistently outperforms massed practice (cramming) for long-term retention across various domains. The benefits are particularly pronounced for complex material and recall over extended periods.",
+      "example": "Instead of studying for a history exam for six hours straight the night before (massed practice), a student studies for one hour each day for six days leading up to the exam, reviewing different topics or practicing different skills each time. This spaced approach results in better recall weeks or months later.",
+      "howToApply": "Break down large learning tasks into smaller, manageable chunks. Schedule regular, shorter study sessions over days or weeks, rather than a single long session. Actively review previously learned material at increasing intervals to reinforce memory and identify knowledge gaps.",
+      "pitfalls": "Requires more discipline and planning to adhere to a consistent schedule. Can feel less immediately productive than cramming, potentially leading to a false sense of security or a perception that it's less efficient in the short term. While superior for long-term retention, it may not feel as effective for immediate, high-stakes recall if the spacing is too wide for very short-term tests.",
+      "origin": "Hermann Ebbinghaus (1885)"
+    },
+    {
       "id": "dual-coding-theory",
       "name": "Dual Coding Theory",
       "category": "Learning",
@@ -5648,12 +5664,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 322,
-    "generated": "2026-11-28",
+    "count": 323,
+    "generated": "2026-11-29",
     "lastAdded": {
-      "name": "Prokope (Moral Progress)",
-      "category": "Philosophy & Stoicism",
-      "date": "2026-11-28"
+      "name": "Distributed Practice",
+      "category": "Learning",
+      "date": "2026-11-29"
     }
   }
 }
