@@ -3936,6 +3936,24 @@
       "origin": "Holt-Lunstad, Smith & Layton, PLOS Medicine, 2010; Harvard Study of Adult Development, founded 1938 (Glueck/Grant studies), now directed by Robert Waldinger; Dan Buettner, *The Blue Zones*, 2008."
     },
     {
+      "id": "social-contagion",
+      "name": "Social Contagion",
+      "category": "Social Dynamics",
+      "tags": [
+        "group behavior",
+        "social influence",
+        "mimicry",
+        "collective action",
+        "norms"
+      ],
+      "oneLiner": "The rapid, often unconscious, spread of behaviors, attitudes, emotions, or ideas through a social network or group.",
+      "description": "Social contagion describes how various phenomena can propagate quickly from person to person within a social system. This spread often occurs without explicit communication or conscious decision-making, driven by mimicry, emotional resonance, and shared social cues. It highlights the profound influence individuals have on each other's actions and states.",
+      "example": "During a public speaking event, one person starts yawning, and soon several others in the audience also begin to yawn, even if they aren't particularly tired. Another example is the rapid adoption of a new slang term or a specific fashion trend among teenagers in a school.",
+      "howToApply": "To foster positive behaviors, model them consistently and visibly within your social circles or team. To mitigate negative contagions, identify and address their source early, or introduce counter-behaviors and norms. Be mindful of your own non-verbal cues and emotional state, as these can spread to others.",
+      "pitfalls": "Can be difficult to distinguish from genuine independent adoption or rational decision-making, especially in complex social phenomena. The concept is sometimes overused to explain fads without sufficient causal evidence. Research on specific types of contagion (e.g., obesity, happiness) has faced replication challenges, suggesting context and underlying mechanisms are crucial.",
+      "origin": "Gustave Le Bon (1895) discussed 'contagion' in crowd psychology, though modern sociological and psychological understandings have evolved significantly."
+    },
+    {
       "id": "social-identity-theory",
       "name": "Social Identity Theory",
       "category": "Social Dynamics",
@@ -5664,12 +5682,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 323,
-    "generated": "2026-11-29",
+    "count": 324,
+    "generated": "2026-11-30",
     "lastAdded": {
-      "name": "Distributed Practice",
-      "category": "Learning",
-      "date": "2026-11-29"
+      "name": "Social Contagion",
+      "category": "Social Dynamics",
+      "date": "2026-11-30"
     }
   }
 }
