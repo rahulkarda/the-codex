@@ -4447,6 +4447,24 @@
       "origin": "Robert J. Sternberg, 1986."
     },
     {
+      "id": "vulnerability-in-relationships",
+      "name": "Vulnerability in Relationships",
+      "category": "Relationships",
+      "tags": [
+        "intimacy",
+        "trust",
+        "communication",
+        "emotional intelligence",
+        "authenticity"
+      ],
+      "oneLiner": "The willingness to expose one's authentic self, including fears and imperfections, as a pathway to deeper connection and trust.",
+      "description": "Vulnerability involves taking emotional risks by sharing private thoughts, feelings, and experiences. This act of openness, despite the potential for rejection or hurt, signals trust and invites a similar response from others. It is crucial for fostering intimacy, strengthening relational bonds, and building genuine connection over time.",
+      "example": "During a difficult conversation, instead of just stating a complaint, a person admits, 'I feel scared that if we don't address this, our relationship might drift apart.' This vulnerable admission reveals an underlying fear and invites a more empathetic and constructive response from their partner.",
+      "howToApply": "Start with small, appropriate disclosures to test the waters and build comfort. Express your feelings directly using 'I' statements, focusing on your internal experience. Be present and receptive when others are vulnerable with you, offering empathy and validation. Practice self-compassion and understand that not all vulnerability will be met with the desired response.",
+      "pitfalls": "Over-sharing too quickly or inappropriately can overwhelm others or be perceived as a burden, rather than an invitation to connect. Vulnerability without discernment can lead to exploitation or emotional exhaustion if boundaries are not maintained. It is not a one-way street; genuine connection requires reciprocal openness and a safe environment, not just one person's constant exposure.",
+      "origin": "Rooted in humanistic psychology (Carl Rogers, 1950s) and attachment theory (John Bowlby, 1960s), popularized by Brené Brown."
+    },
+    {
       "id": "compound-interest",
       "name": "Compound Interest",
       "category": "Money & Time",
@@ -5682,12 +5700,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 324,
-    "generated": "2026-11-30",
+    "count": 325,
+    "generated": "2026-12-01",
     "lastAdded": {
-      "name": "Social Contagion",
-      "category": "Social Dynamics",
-      "date": "2026-11-30"
+      "name": "Vulnerability in Relationships",
+      "category": "Relationships",
+      "date": "2026-12-01"
     }
   }
 }
