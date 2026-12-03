@@ -2428,6 +2428,23 @@
       "origin": "Sophie Leroy, 2009 (Ph.D. dissertation, later published in academic journals)"
     },
     {
+      "id": "attention-reset-microbreak",
+      "name": "Attention-Reset Microbreak",
+      "category": "Focus & Habits",
+      "tags": [
+        "focus",
+        "productivity",
+        "neuroscience",
+        "habits"
+      ],
+      "oneLiner": "Taking intentional 40-second to 2-minute gaze shifts or micro-meditations to clear attentional bottlenecks and restore sustained cognitive focus.",
+      "description": "Prolonged computer work creates visual and cognitive strain that degrades executive function and working memory over time. By briefly shifting focus to a distant horizon or practicing deliberate sensory resetting, you clear neural fatigue and restore baseline attentional capacity without fully breaking workflow momentum.",
+      "example": "Every 45 minutes of writing code, you stop, look out a window at an object at least 20 feet away for 60 seconds, and take five slow breaths to reset your visual gaze before returning to the screen.",
+      "howToApply": "Set a subtle interval timer for every 50 minutes. When it sounds, look away from your monitor toward the furthest point in your room or outside, relax your jaw, and let your eyes defocus completely for 60 seconds before resuming work.",
+      "pitfalls": "Treating microbreaks as an excuse to check social media or smartphones, which introduces high cognitive load and active attention residue rather than true cognitive rest.",
+      "origin": "Informed by modern optometric research on the 20-20-20 rule (Dr. Jeffrey Anshel, 1991) and contemporary neuroscience studies on brief attentional restoration."
+    },
+    {
       "id": "commitment-device",
       "name": "Commitment Device",
       "category": "Focus & Habits",
@@ -5700,12 +5717,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 325,
-    "generated": "2026-12-01",
+    "count": 326,
+    "generated": "2026-12-03",
     "lastAdded": {
-      "name": "Vulnerability in Relationships",
-      "category": "Relationships",
-      "date": "2026-12-01"
+      "name": "Attention-Reset Microbreak",
+      "category": "Focus & Habits",
+      "date": "2026-12-03"
     }
   }
 }
