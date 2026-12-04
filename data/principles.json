@@ -686,6 +686,23 @@
       "origin": "Memory effect documented by Bennet Murdock, 1962, 'The serial position effect of free recall,' Journal of Experimental Psychology 64:482-488; decision-making applications throughout the heuristics-and-biases tradition (Kahneman, Slovic & Tversky 1982)."
     },
     {
+      "id": "rhine-fallacy",
+      "name": "Rhine Fallacy",
+      "category": "Cognitive Bias",
+      "tags": [
+        "cognitive-bias",
+        "statistics",
+        "probability",
+        "decision-making"
+      ],
+      "oneLiner": "The flawed tendency to interpret statistical noise, random coincidence, or artifacts of multiple testing as evidence of a genuine anomalous effect.",
+      "description": "Named after parapsychologist J.B. Rhine's controversial card-guessing experiments, the Rhine Fallacy occurs when observers mistake statistical fluctuation or experimental error for profound signal. When researchers run numerous trials or test many hypotheses without correcting for multiple comparisons, chance occurrences naturally produce seemingly impossible streaks. Humans fall prey to this bias by inventing elaborate theories to explain patterns that are purely the product of random variance.",
+      "example": "A trader notices a specific stock pattern occurs three times around a full moon and concludes a mystical lunar correlation exists, ignoring the thousands of times the pattern failed or occurred during other phases.",
+      "howToApply": "Enforce strict statistical thresholds (such as lowering alpha levels or applying Bonferroni corrections) when evaluating unexpected patterns. Always ask whether the observed pattern could be the result of random chance across many unrecorded observations.",
+      "pitfalls": "Overcorrecting into radical skepticism where genuine, novel anomalies or weak signals are prematurely dismissed as mere noise.",
+      "origin": "Named after J.B. Rhine's parapsychology experiments by critics analyzing how statistical artifacts are mistaken for psychic phenomena, mid-20th century."
+    },
+    {
       "id": "spotlight-effect",
       "name": "Spotlight Effect",
       "category": "Cognitive Bias",
@@ -5717,12 +5734,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 326,
-    "generated": "2026-12-03",
+    "count": 327,
+    "generated": "2026-12-04",
     "lastAdded": {
-      "name": "Attention-Reset Microbreak",
-      "category": "Focus & Habits",
-      "date": "2026-12-03"
+      "name": "Rhine Fallacy",
+      "category": "Cognitive Bias",
+      "date": "2026-12-04"
     }
   }
 }
