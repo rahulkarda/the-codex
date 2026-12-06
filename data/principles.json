@@ -4923,6 +4923,23 @@
       "origin": "George A. Akerlof, \"The Market for 'Lemons': Quality Uncertainty and the Market Mechanism,\" 1970"
     },
     {
+      "id": "baumols-cost-disease",
+      "name": "Baumol's Cost Disease",
+      "category": "Economics & Incentives",
+      "tags": [
+        "economics",
+        "productivity",
+        "incentives",
+        "labor"
+      ],
+      "oneLiner": "The phenomenon where salaries rise in jobs that have experienced no increase in labor productivity, in order to compete with wages in sectors that have.",
+      "description": "First observed in the performing arts, Baumol's Cost Disease explains why certain vital services—like education, healthcare, and live music—become progressively more expensive over time. Because technological innovation makes manufacturing and other sectors vastly more productive, workers in those tech-driven fields demand and receive higher wages. To prevent service-sector workers (like teachers or nurses) from quitting for tech jobs, service wages must also rise, despite no corresponding increase in output per hour.",
+      "example": "A university must pay its professors competitive salaries to keep them from leaving for high-tech industries, even though teaching a classroom of students takes the same amount of human time today as it did a century ago.",
+      "howToApply": "Anticipate long-term cost inflation in labor-intensive sectors like childcare, healthcare, and education when budgeting for the future, knowing that efficiency gains will be inherently harder to achieve there than in software or manufacturing.",
+      "pitfalls": "Mistaking cost inflation in labor-heavy sectors for purely administrative bloat or market failure, ignoring the structural necessity of wage matching across an interconnected labor market.",
+      "origin": "William J. Baumol and William G. Bowen, 1966."
+    },
+    {
       "id": "coase-theorem",
       "name": "Coase Theorem",
       "category": "Economics & Incentives",
@@ -5734,12 +5751,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 327,
-    "generated": "2026-12-04",
+    "count": 328,
+    "generated": "2026-12-06",
     "lastAdded": {
-      "name": "Rhine Fallacy",
-      "category": "Cognitive Bias",
-      "date": "2026-12-04"
+      "name": "Baumol's Cost Disease",
+      "category": "Economics & Incentives",
+      "date": "2026-12-06"
     }
   }
 }
