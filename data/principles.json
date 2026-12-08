@@ -5383,6 +5383,23 @@
       "origin": "Dan Buettner, 2004 (National Geographic article 'The Secrets of a Long Life')"
     },
     {
+      "id": "cardiorespiratory-fitness-crf-and-vo2-max",
+      "name": "Cardiorespiratory Fitness (CRF) and VO2 Max",
+      "category": "Health & Longevity",
+      "tags": [
+        "longevity",
+        "cardio",
+        "fitness",
+        "prevention"
+      ],
+      "oneLiner": "Cardiorespiratory fitness measured by VO2 max is one of the strongest independent predictors of all-cause mortality and healthspan.",
+      "description": "Cardiorespiratory fitness (CRF), quantified by VO2 max (the maximum amount of oxygen your body can use during exercise), is increasingly recognized by longevity researchers as a vital sign. Higher VO2 max levels correlate strongly with a reduced risk of cardiovascular disease, cancer, and all-cause mortality. In fact, moving from low to above-average CRF yields a greater reduction in mortality risk than quitting smoking.",
+      "example": "A 45-year-old executive incorporates a mix of Zone 2 training and high-intensity interval training (HIIT) into their weekly routine, deliberately tracking their estimated VO2 max to build a physiological buffer against age-related decline.",
+      "howToApply": "Measure or estimate your baseline VO2 max using standardized tests or wearable tech. Dedicate 80% of your weekly cardio volume to Zone 2 aerobic training and 20% to high-intensity intervals to systematically improve oxygen utilization.",
+      "pitfalls": "Treating VO2 max as a vanity metric rather than a functional reserve can lead to overtraining or injury. Consumer wearables provide estimates that can vary widely in accuracy compared to laboratory gas-exchange testing.",
+      "origin": "Derived from decades of exercise physiology research, notably popularized in modern longevity science by Dr. Peter Attia and foundational epidemiological studies by Dr. Steven Blair."
+    },
+    {
       "id": "chronic-inflammation",
       "name": "Chronic Inflammation",
       "category": "Health & Longevity",
@@ -5751,12 +5768,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 328,
-    "generated": "2026-12-06",
+    "count": 329,
+    "generated": "2026-12-08",
     "lastAdded": {
-      "name": "Baumol's Cost Disease",
-      "category": "Economics & Incentives",
-      "date": "2026-12-06"
+      "name": "Cardiorespiratory Fitness (CRF) and VO2 Max",
+      "category": "Health & Longevity",
+      "date": "2026-12-08"
     }
   }
 }
