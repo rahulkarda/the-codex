@@ -4905,6 +4905,23 @@
       "origin": "Ashley Whillans, Elizabeth Dunn, et al. (2017)"
     },
     {
+      "id": "time-sustaining-assets",
+      "name": "Time-Sustaining Assets",
+      "category": "Money & Time",
+      "tags": [
+        "wealth",
+        "time-management",
+        "lifestyle-design",
+        "investing"
+      ],
+      "oneLiner": "Purchasing items, services, or systems that permanently remove recurring friction or labor from your life, trading capital to buy back hours.",
+      "description": "Time-Sustaining Assets represent a conscious shift from acquiring status symbols to acquiring solutions that yield perpetual time dividends. While traditional investments focus purely on financial yield, these assets leverage monetary capital to reduce operational drag, cognitive load, and daily chore overhead. By systematically offloading low-leverage tasks through automation or delegation, individuals protect their attention for high-value pursuits.",
+      "example": "Hiring a regular cleaning service or purchasing a high-end robotic vacuum to reclaim three hours every weekend, directly converting surplus financial capital into uninterrupted focus or leisure.",
+      "howToApply": "Audit your weekly schedule for recurring low-leverage tasks that you genuinely dislike and can afford to outsource. Calculate the monthly cost of delegating each task against your personal hourly value or stress threshold, then systematically redirect capital to buy back those blocks of time.",
+      "pitfalls": "Treating this as an excuse to indulge in lifestyle inflation or convenience spending for tasks you actually enjoy or find grounding. Over-delegation can also lead to a loss of basic functional competence or unintended oversight burdens.",
+      "origin": "Implicitly developed through modern lifestyle design literature, popularized by thinkers advocating for 'time affluence' over pure wealth accumulation (e.g., Tim Ferriss, 2007)."
+    },
+    {
       "id": "adverse-selection",
       "name": "Adverse Selection",
       "category": "Economics & Incentives",
@@ -5768,12 +5785,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 329,
-    "generated": "2026-12-08",
+    "count": 330,
+    "generated": "2026-12-09",
     "lastAdded": {
-      "name": "Cardiorespiratory Fitness (CRF) and VO2 Max",
-      "category": "Health & Longevity",
-      "date": "2026-12-08"
+      "name": "Time-Sustaining Assets",
+      "category": "Money & Time",
+      "date": "2026-12-09"
     }
   }
 }
