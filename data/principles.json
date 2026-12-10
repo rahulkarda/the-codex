@@ -1345,6 +1345,23 @@
       "origin": "Jonathan L. Freedman & Scott C. Fraser, 1966"
     },
     {
+      "id": "generation-effect",
+      "name": "Generation Effect",
+      "category": "Psychology Effect",
+      "tags": [
+        "memory",
+        "learning",
+        "cognitive-psychology",
+        "education"
+      ],
+      "oneLiner": "Information is better remembered if it is generated from one's own mind rather than simply read or heard.",
+      "description": "The generation effect is a cognitive phenomenon where self-generated information is recalled significantly better than material presented passively. When individuals actively construct answers, solve problems, or complete partial words, deeper cognitive processing and distinct memory traces are established. This robust effect underpins many active-learning frameworks by shifting the learner from a passive consumer to an active producer.",
+      "example": "Studying vocabulary by filling in the missing letters of a target word ('s_i_e_ce') leads to much higher retention on a later test than simply reading the complete word ('science').",
+      "howToApply": "Transform passive study or review sessions into active generation tasks. Instead of re-reading a textbook or set of notes, close the book and write down summary explanations from memory, create your own practice questions, or predict answers before checking them.",
+      "pitfalls": "If the generated information is incorrect or flawed, the generation effect can entrench misconceptions and make incorrect data harder to correct later. It also requires higher cognitive load and frustration tolerance than passive review.",
+      "origin": "N. J. Slameka and P. J. Graf, 1978, in their seminal paper 'The generation effect: Delineation of a phenomenon within the reading context.'"
+    },
+    {
       "id": "growth-mindset",
       "name": "Growth Mindset",
       "category": "Psychology Effect",
@@ -5785,12 +5802,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 330,
-    "generated": "2026-12-09",
+    "count": 331,
+    "generated": "2026-12-10",
     "lastAdded": {
-      "name": "Time-Sustaining Assets",
-      "category": "Money & Time",
-      "date": "2026-12-09"
+      "name": "Generation Effect",
+      "category": "Psychology Effect",
+      "date": "2026-12-10"
     }
   }
 }
