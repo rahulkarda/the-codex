@@ -3528,6 +3528,23 @@
       "origin": "Penelope Brown and Stephen C. Levinson, 1978"
     },
     {
+      "id": "punctuation-in-communication",
+      "name": "Punctuation in Communication",
+      "category": "Communication",
+      "tags": [
+        "interpersonal-dynamics",
+        "systems-thinking",
+        "conflict-resolution",
+        "feedback-loops"
+      ],
+      "oneLiner": "The arbitrary division of continuous communication sequences into alternating causes and effects, where each participant believes they are only reacting to the other.",
+      "description": "Punctuation in communication describes how individuals segment a continuous loop of interaction into discrete stimulus-response events, typically assigning blame to the other party for starting it. Because participants punctuate the timeline differently (e.g., 'I withdraw because you nag' versus 'I nag because you withdraw'), they become trapped in circular feedback loops that reinforce their own perceived innocence. Recognizing how you punctuate a conflict allows you to step outside the linear cause-and-effect illusion and examine the systemic cycle as a whole.",
+      "example": "In a marriage, Partner A believes Partner B's coldness causes their own verbal criticism, while Partner B believes Partner A's criticism causes their own cold withdrawal. Both view their own behavior as a justified reaction, locking them into a perpetual loop.",
+      "howToApply": "Map out a recurring conflict as a circular loop rather than a straight line of blame. Identify where you arbitrarily start the sequence, and explicitly ask your counterpart how they sequence the events to find where the feedback loop is sustained.",
+      "pitfalls": "Mistaking punctuation analysis for taking 100% unilateral blame, or using it as a semantic trick to gaslight others into thinking their reactions are entirely unprovoked.",
+      "origin": "Paul Watzlawick, Janet Beavin Bavelas, and Don Jackson, 1967 (Pragmatics of Human Communication)."
+    },
+    {
       "id": "rapoports-rules",
       "name": "Rapoport's Rules",
       "category": "Communication",
@@ -5802,12 +5819,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 331,
-    "generated": "2026-12-10",
+    "count": 332,
+    "generated": "2026-12-11",
     "lastAdded": {
-      "name": "Generation Effect",
-      "category": "Psychology Effect",
-      "date": "2026-12-10"
+      "name": "Punctuation in Communication",
+      "category": "Communication",
+      "date": "2026-12-11"
     }
   }
 }
