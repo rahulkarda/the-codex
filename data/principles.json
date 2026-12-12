@@ -1886,6 +1886,23 @@
       "origin": "Epictetus, Discourses (c. 108 AD)"
     },
     {
+      "id": "sympatheia",
+      "name": "Sympatheia",
+      "category": "Philosophy & Stoicism",
+      "tags": [
+        "stoicism",
+        "interconnectedness",
+        "philosophy",
+        "systems-thinking"
+      ],
+      "oneLiner": "The Stoic concept of the mutual interdependence and holistic unity of everything in the universe.",
+      "description": "Sympatheia describes the intrinsic, living connection linking all parts of the cosmos into a single, unified organism. In Stoic philosophy, this means human actions, nature, and events do not occur in isolation; everything affects everything else. Recognizing this mutual relationship dissolves the illusion of radical separation between the self and the external world.",
+      "example": "When a leader realizes that an unethical shortcut in manufacturing harms not just the consumer and the environment, but ultimately degrades their own character through interconnected cause and effect, they are operating under an awareness of Sympatheia.",
+      "howToApply": "Before taking an action, trace its ripple effects outward through your community, environment, and ecosystem. Cultivate a sense of civic duty and global empathy by viewing your fellow human beings as limbs of the same universal body.",
+      "pitfalls": "Mistaking Sympatheia for passive mysticism or fatalism. It is a call to active, responsible stewardship within a web of consequences, not an excuse to disengage from agency.",
+      "origin": "Ancient Stoic philosophy, prominently articulated by Marcus Aurelius and Chrysippus, c. 3rd century BCE."
+    },
+    {
       "id": "sympatheia-cosmic-interconnectedness",
       "name": "Sympatheia (Cosmic Interconnectedness)",
       "category": "Philosophy & Stoicism",
@@ -5819,12 +5836,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 332,
-    "generated": "2026-12-11",
+    "count": 333,
+    "generated": "2026-12-12",
     "lastAdded": {
-      "name": "Punctuation in Communication",
-      "category": "Communication",
-      "date": "2026-12-11"
+      "name": "Sympatheia",
+      "category": "Philosophy & Stoicism",
+      "date": "2026-12-12"
     }
   }
 }
