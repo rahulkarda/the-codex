@@ -2095,6 +2095,23 @@
       "origin": "James Clear, Atomic Habits (2018), building on behavioral psychology, BJ Fogg's Tiny Habits research, and the kaizen tradition."
     },
     {
+      "id": "attention-budgeting",
+      "name": "Attention Budgeting",
+      "category": "Productivity",
+      "tags": [
+        "productivity",
+        "attention management",
+        "cognitive load",
+        "energy management"
+      ],
+      "oneLiner": "Treating mental focus as a finite daily financial currency, allocating fixed amounts of attention to specific tasks before bankruptcy occurs.",
+      "description": "Attention Budgeting shifts focus from managing time to managing cognitive bandwidth. Just as a financial budget prevents overspending, this framework requires categorizing daily tasks by their cognitive cost and intentionally capping expenditures to prevent mental fatigue and decision paralysis. By auditing where attention goes, individuals can protect high-value cognitive reserves for critical work rather than squandering them on low-yield stimuli.",
+      "example": "An engineer allocates a 'budget' of 70 attention points for the day: 50 points are reserved for writing complex backend architecture in the morning, leaving 20 points for answering emails and Slack messages in the afternoon.",
+      "howToApply": "Conduct a weekly attention audit to identify your highest-cognitive-cost activities. Assign a relative 'cost' value (e.g., scale of 1 to 10) to your daily responsibilities, and hard-stop non-essential tasks once your daily attention allowance is spent.",
+      "pitfalls": "Assigning arbitrary values without listening to biological feedback can lead to inaccurate budgeting. Furthermore, unexpected crises can instantly bankrupt an inflexible attention budget if buffers are not built in.",
+      "origin": "Derived from Daniel Kahneman's capacity model of attention and general resource allocation theories in cognitive psychology, c. 1970s."
+    },
+    {
       "id": "batching",
       "name": "Batching",
       "category": "Productivity",
@@ -5836,12 +5853,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 333,
-    "generated": "2026-12-12",
+    "count": 334,
+    "generated": "2026-12-13",
     "lastAdded": {
-      "name": "Sympatheia",
-      "category": "Philosophy & Stoicism",
-      "date": "2026-12-12"
+      "name": "Attention Budgeting",
+      "category": "Productivity",
+      "date": "2026-12-13"
     }
   }
 }
