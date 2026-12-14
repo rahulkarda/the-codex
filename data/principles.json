@@ -342,6 +342,23 @@
       "origin": "Vilfredo Pareto observed Italian land-ownership distribution in 1906; Joseph M. Juran reframed it as the 'vital few and trivial many' management principle in 1941."
     },
     {
+      "id": "say-do-gap",
+      "name": "Say-Do Gap",
+      "category": "Mental Model",
+      "tags": [
+        "behavioral-economics",
+        "psychology",
+        "decision-making",
+        "execution"
+      ],
+      "oneLiner": "The persistent discrepancy between what people say they will do and what they actually do when faced with real-world constraints.",
+      "description": "The Say-Do Gap highlights the cognitive and situational divergence between stated intentions (attitudinal data) and actual behavior (revealed preferences). People often genuinely believe their future actions will align with their ideals, but fail to account for future friction, emotional state shifts, and resource scarcity. Recognizing this gap prevents planners from relying solely on surveys, focus groups, or self-reports to predict human action.",
+      "example": "A consumer survey indicates that 85% of shoppers prefer sustainable, ethically produced packaging and intend to buy it. However, when those same shoppers face a choice at the shelf where eco-friendly options cost slightly more or take an extra second to locate, actual sales for sustainable products remain below 10%.",
+      "howToApply": "Never trust initial enthusiasm or stated intentions as validation for a plan or product. Instead, design tests that measure revealed preferences through actual behavior, skin-in-the-game commitments, or small pre-orders.",
+      "pitfalls": "Assuming that bridging the gap is simply a matter of 'raising awareness' or education. Often, the gap exists because of structural friction or cost, not lack of care.",
+      "origin": "Common concept in behavioral economics and market research, formalized across various consumer psychology frameworks mid-20th century."
+    },
+    {
       "id": "systems-thinking",
       "name": "Systems Thinking",
       "category": "Mental Model",
@@ -5853,12 +5870,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 334,
-    "generated": "2026-12-13",
+    "count": 335,
+    "generated": "2026-12-14",
     "lastAdded": {
-      "name": "Attention Budgeting",
-      "category": "Productivity",
-      "date": "2026-12-13"
+      "name": "Say-Do Gap",
+      "category": "Mental Model",
+      "date": "2026-12-14"
     }
   }
 }
