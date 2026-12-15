@@ -1153,6 +1153,23 @@
       "origin": "Herbert A. Simon, 1956"
     },
     {
+      "id": "satisficing-vs-maximizing",
+      "name": "Satisficing vs Maximizing",
+      "category": "Decision-Making",
+      "tags": [
+        "decision-making",
+        "heuristics",
+        "psychology",
+        "behavioral-economics"
+      ],
+      "oneLiner": "Maximizers search for the absolute best option through exhaustive analysis, while satisficers accept an option that merely meets their threshold of adequacy.",
+      "description": "Introduced by Herbert Simon, satisficing combines 'satisfy' and 'suffice' to describe a decision-making strategy that aims for a good enough solution rather than an optimal one. In contrast, maximizers evaluate all possible alternatives, leading to higher objective outcomes but significantly lower subjective satisfaction, increased stress, and regret. Understanding this distinction helps combat analysis paralysis in complex environments.",
+      "example": "When buying a laptop, a maximizer reads every review online for weeks to find the single highest-rated model. A satisficer determines they need at least 16GB of RAM and a 13-inch screen, then buys the first laptop that meets those criteria.",
+      "howToApply": "Define your criteria and minimum acceptable thresholds before beginning a search. Once you find an option that meets those standards, cut off the search and commit immediately without looking back.",
+      "pitfalls": "Setting thresholds too low can result in consistently poor choices, while failing to recognize when a high-stakes decision genuinely demands a maximizing approach can lead to costly oversights.",
+      "origin": "Herbert Simon, 1956 (further popularized by Barry Schwartz in 'The Paradox of Choice', 2004)."
+    },
+    {
       "id": "schelling-point",
       "name": "Schelling Point",
       "category": "Decision-Making",
@@ -5870,12 +5887,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 335,
-    "generated": "2026-12-14",
+    "count": 336,
+    "generated": "2026-12-15",
     "lastAdded": {
-      "name": "Say-Do Gap",
-      "category": "Mental Model",
-      "date": "2026-12-14"
+      "name": "Satisficing vs Maximizing",
+      "category": "Decision-Making",
+      "date": "2026-12-15"
     }
   }
 }
