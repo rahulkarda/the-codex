@@ -1708,6 +1708,23 @@
       "origin": "Epictetus, Discourses (c. 108 AD)"
     },
     {
+      "id": "ataraxia",
+      "name": "Ataraxia",
+      "category": "Philosophy & Stoicism",
+      "tags": [
+        "stoicism",
+        "mental-models",
+        "emotional-regulation",
+        "philosophy"
+      ],
+      "oneLiner": "A state of untroubled, robust tranquility and freedom from mental anxiety, achieved by aligning judgments with nature.",
+      "description": "Ataraxia is a classical Greek philosophical concept denoting an untroubled, steady mind free from emotional turbulence and fear. While heavily integrated into Stoicism and Epicureanism, it represents the ultimate psychological payoff of mastering one's responses to external events. It is not achieved by altering the world, but by radically altering how one evaluates the world.",
+      "example": "When a project fails catastrophically, an executive experiencing ataraxia avoids panic or despair, recognizing that the outcome belongs to external factors while their rational response is fully within their control.",
+      "howToApply": "When facing a crisis, pause to audit your immediate impressions. Ask yourself if the anxiety you feel is driven by objective reality or your subjective judgments about that reality, then discard the unnecessary mental additions.",
+      "pitfalls": "Ataraxia is frequently misinterpreted as cold indifference, apathy, or emotional suppression. In practice, true ataraxia accommodates appropriate affective engagement and compassion while preventing destructive agitation.",
+      "origin": "Ancient Greek philosophy, widely articulated by Pyrrho, Epicurus, and later Stoic writers like Epictetus."
+    },
+    {
       "id": "cognitive-distancing",
       "name": "Cognitive Distancing",
       "category": "Philosophy & Stoicism",
@@ -5887,12 +5904,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 336,
-    "generated": "2026-12-15",
+    "count": 337,
+    "generated": "2026-12-16",
     "lastAdded": {
-      "name": "Satisficing vs Maximizing",
-      "category": "Decision-Making",
-      "date": "2026-12-15"
+      "name": "Ataraxia",
+      "category": "Philosophy & Stoicism",
+      "date": "2026-12-16"
     }
   }
 }
