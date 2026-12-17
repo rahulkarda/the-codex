@@ -703,6 +703,23 @@
       "origin": "Memory effect documented by Bennet Murdock, 1962, 'The serial position effect of free recall,' Journal of Experimental Psychology 64:482-488; decision-making applications throughout the heuristics-and-biases tradition (Kahneman, Slovic & Tversky 1982)."
     },
     {
+      "id": "restraint-bias",
+      "name": "Restraint Bias",
+      "category": "Cognitive Bias",
+      "tags": [
+        "cognitive-bias",
+        "self-control",
+        "temptation",
+        "psychology"
+      ],
+      "oneLiner": "The tendency for people to overestimate their ability to control impulsive behavior when facing temptation.",
+      "description": "Restraint bias is a psychological phenomenon where individuals believe they possess much more self-control than they actually do. Because of this illusion, people routinely expose themselves to high-risk environments or tempting stimuli, assuming they can resist easily. When the temptation arrives, willpower fails, leading to poor decision-making and impulsive lapses.",
+      "example": "A person trying to quit social media keeps their phone on their desk with notifications enabled, believing they have the discipline to ignore it, only to find themselves constantly scrolling.",
+      "howToApply": "Avoid relying solely on willpower. Instead, design your environment to remove temptations entirely (e.g., blocking apps, keeping junk food out of the house) rather than testing your self-control.",
+      "pitfalls": "Confusing confidence with capability; assuming that a past success against temptation means you are immune to it in the future under different stress levels.",
+      "origin": "Heidi Grant Halvorson, Gretchen B. Chapman, and Allison O. Conner (2003), building on earlier work regarding self-regulation and impulse control."
+    },
+    {
       "id": "rhine-fallacy",
       "name": "Rhine Fallacy",
       "category": "Cognitive Bias",
@@ -5904,12 +5921,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 337,
-    "generated": "2026-12-16",
+    "count": 338,
+    "generated": "2026-12-17",
     "lastAdded": {
-      "name": "Ataraxia",
-      "category": "Philosophy & Stoicism",
-      "date": "2026-12-16"
+      "name": "Restraint Bias",
+      "category": "Cognitive Bias",
+      "date": "2026-12-17"
     }
   }
 }
