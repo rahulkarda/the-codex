@@ -2546,6 +2546,23 @@
       "origin": "James Clear, 'Atomic Habits' (2018), Chapter 16; jamesclear.com essays on 'never miss twice.'"
     },
     {
+      "id": "attention-fasting",
+      "name": "Attention Fasting",
+      "category": "Focus & Habits",
+      "tags": [
+        "focus",
+        "digital-minimalism",
+        "habits",
+        "attention"
+      ],
+      "oneLiner": "Deliberately abstaining from high-stimulation digital inputs and distraction to recalibrate baseline dopamine and restore sustained attention span.",
+      "description": "Attention fasting involves periods of complete or partial withdrawal from high-dopamine triggers like smartphones, social media, and constant notifications. By starving the brain of hyper-stimulating micro-rewards, individuals lower their neural tolerance for boredom, making deep, prolonged focus on low-stimulation tasks like reading or writing achievable again.",
+      "example": "An engineer feeling chronically unable to read a book without checking their phone spends an entire Saturday completely offline, utilizing a dumbphone, walking without music, and doing zero digital consumption.",
+      "howToApply": "Schedule a weekly half-day or monthly full-day 'attention fast.' Remove all addictive apps, hide screens out of sight, and allow yourself to experience unstructured boredom to naturally reset your focus threshold.",
+      "pitfalls": "Treating the fast as a strict ascetic badge of honor rather than a cognitive reset; using the 'fast' period to ruminate anxiously instead of resting the attentional system.",
+      "origin": "Popularized by digital minimalists and Cal Newport around 2019, drawing parallels from modern behavioral psychology and dopamine regulation concepts."
+    },
+    {
       "id": "attention-residue",
       "name": "Attention Residue",
       "category": "Focus & Habits",
@@ -5921,12 +5938,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 338,
-    "generated": "2026-12-17",
+    "count": 339,
+    "generated": "2026-12-18",
     "lastAdded": {
-      "name": "Restraint Bias",
-      "category": "Cognitive Bias",
-      "date": "2026-12-17"
+      "name": "Attention Fasting",
+      "category": "Focus & Habits",
+      "date": "2026-12-18"
     }
   }
 }
