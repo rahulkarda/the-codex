@@ -1585,6 +1585,23 @@
       "origin": "Jack Brehm, 1966"
     },
     {
+      "id": "rosy-retrospection",
+      "name": "Rosy Retrospection",
+      "category": "Psychology Effect",
+      "tags": [
+        "cognitive-bias",
+        "memory",
+        "emotion",
+        "decision-making"
+      ],
+      "oneLiner": "The psychological tendency to remember past events and periods more positively than they were actually experienced at the time.",
+      "description": "Rosy retrospection causes people to recall past experiences—such as vacations, childhoods, or previous jobs—with a disproportionate focus on positive details while fading out negative aspects, frustrations, or boredom. Over time, negative emotions decay faster in memory than positive emotions, leaving behind a sanitized, idealized version of the past. This phenomenon heavily skews nostalgia, driving people to repeat past mistakes or romanticize historical eras.",
+      "example": "After a grueling two-week backpacking trip filled with constant rain, lost trails, and heavy blisters, a traveler looks back six months later and describes it as the best adventure of their life, completely omitting the misery.",
+      "howToApply": "When evaluating whether to repeat a past experience or return to a former situation, rely on contemporaneous notes, journals, or data rather than unfiltered nostalgic memories to assess the reality of how it felt.",
+      "pitfalls": "Mistaking rosy retrospection for objective wisdom can lead to chronic nostalgia traps, such as returning to toxic former workplaces or ex-partners under the false belief that 'things were better back then.'",
+      "origin": "Charles A. Mitchell and colleagues, 1997, studying how students evaluated vacation experiences over time."
+    },
+    {
       "id": "scarcity-principle",
       "name": "Scarcity Principle",
       "category": "Psychology Effect",
@@ -5938,12 +5955,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 339,
-    "generated": "2026-12-18",
+    "count": 340,
+    "generated": "2026-12-19",
     "lastAdded": {
-      "name": "Attention Fasting",
-      "category": "Focus & Habits",
-      "date": "2026-12-18"
+      "name": "Rosy Retrospection",
+      "category": "Psychology Effect",
+      "date": "2026-12-19"
     }
   }
 }
