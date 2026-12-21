@@ -290,6 +290,23 @@
       "origin": "Albert Goldman in The New Republic, 1964; named the 'Lindy Law' by Mandelbrot, 1982; sharpened by Taleb in Antifragile, 2012."
     },
     {
+      "id": "map-territory-fallacy",
+      "name": "Map–Territory Fallacy",
+      "category": "Mental Model",
+      "tags": [
+        "epistemology",
+        "cognitive-biases",
+        "decision-making",
+        "systems-thinking"
+      ],
+      "oneLiner": "The confusion between a model, theory, or belief and the actual reality it represents.",
+      "description": "Originating from Alfred Korzybski's statement 'the map is not the territory,' this mental model warns against treating abstractions, data points, or plans as the complex reality they describe. Models are necessarily simplified compressions of reality designed for specific utility, not exhaustive replicas. Confusing the two leads to dogmatism, failed predictions, and disastrous policy implementations when the model diverges from ground truth.",
+      "example": "A tech startup creates a sophisticated user-engagement funnel on a whiteboard, viewing low drop-off rates as proof of product-market fit, only to realize real users abandon the app due to frustrating UI nuances not captured on the flowchart.",
+      "howToApply": "Regularly audit your assumptions by stepping away from dashboards, reports, and spreadsheets to observe direct reality. Ask: 'Where does my model fail to capture the messy details on the ground?'",
+      "pitfalls": "Dismissing all models and abstractions as useless. Every model is flawed, but some are useful; the key is knowing the boundary conditions of your abstractions.",
+      "origin": "Alfred Korzybski, 1931, introduced in his paper 'A Non-Aristotelian System and its Necessity for Rigour in Thinking'."
+    },
+    {
       "id": "murphys-law",
       "name": "Murphy's Law",
       "category": "Mental Model",
@@ -5955,12 +5972,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 340,
-    "generated": "2026-12-19",
+    "count": 341,
+    "generated": "2026-12-21",
     "lastAdded": {
-      "name": "Rosy Retrospection",
-      "category": "Psychology Effect",
-      "date": "2026-12-19"
+      "name": "Map–Territory Fallacy",
+      "category": "Mental Model",
+      "date": "2026-12-21"
     }
   }
 }
