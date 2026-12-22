@@ -4614,6 +4614,23 @@
       "origin": "Arthur Aron and Elaine N. Aron, 1986"
     },
     {
+      "id": "social-baseline-theory",
+      "name": "Social Baseline Theory",
+      "category": "Relationships",
+      "tags": [
+        "relationships",
+        "neuroscience",
+        "attachment",
+        "co-regulation"
+      ],
+      "oneLiner": "Human brains are wired to treat social proximity and cooperation as the default physical environment for minimizing energy expenditure and regulating stress.",
+      "description": "Proposed by James A. Coan and David S. Sbarra, Social Baseline Theory posits that the human brain assumes a default environment containing other people who can share the physical and emotional load of life. When we are isolated, the brain perceives a higher baseline cost for risk and effort, increasing neurological and physiological stress. Proximity to trusted relational partners offloads cognitive and metabolic burdens, preserving bodily resources and enhancing resilience.",
+      "example": "A hiker who encounters a steep cliff alone experiences a sharp spike in cortisol and physical exertion. If that same hiker is accompanied by a trusted companion, the brain estimates the physical demand and risk as lower, resulting in measurably reduced physiological strain.",
+      "howToApply": "intentionally cultivate deep, low-friction relational networks rather than relying entirely on hyper-independence. Before tackling high-stress tasks or processing trauma, deliberately seek out the physical or psychological presence of a secure attachment figure to support nervous system regulation.",
+      "pitfalls": "Mistaking toxic or high-conflict relationships for supportive baselines; poor-quality or unpredictable relationships can actually increase allostatic load rather than reducing it. The theory is sometimes overgeneralized to assume any social contact is beneficial, ignoring the severe physiological costs of loneliness masked by superficial interactions.",
+      "origin": "James A. Coan and David S. Sbarra, 2006 (formalized in subsequent papers on human attachment and neuroimaging)."
+    },
+    {
       "id": "social-exchange-theory",
       "name": "Social Exchange Theory",
       "category": "Relationships",
@@ -5972,12 +5989,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 341,
-    "generated": "2026-12-21",
+    "count": 342,
+    "generated": "2026-12-22",
     "lastAdded": {
-      "name": "Map–Territory Fallacy",
-      "category": "Mental Model",
-      "date": "2026-12-21"
+      "name": "Social Baseline Theory",
+      "category": "Relationships",
+      "date": "2026-12-22"
     }
   }
 }
