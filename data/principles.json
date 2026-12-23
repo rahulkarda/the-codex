@@ -4069,6 +4069,23 @@
       "origin": "Peter, L. J., & Hull, R. (1969), 'The Peter Principle: Why Things Always Go Wrong.' Empirical confirmation in Benson, A., Li, D., & Shue, K. (2019), 'Promotions and the Peter Principle,' Quarterly Journal of Economics 134(4), 2085-2134."
     },
     {
+      "id": "pillarization",
+      "name": "Pillarization",
+      "category": "Social Dynamics",
+      "tags": [
+        "social-cohesion",
+        "institutions",
+        "polarization",
+        "segregation"
+      ],
+      "oneLiner": "A society organizing its institutions into distinct, parallel subcultures so that groups can coexist while living largely separate lives.",
+      "description": "Pillarization describes a social architecture where distinct religious, ideological, or ethnic groups establish their own comprehensive network of institutions—including schools, media, hospitals, trade unions, and political parties. Originally describing Dutch and Belgian society in the 19th and 20th centuries, it allows diverse communities to maintain absolute internal autonomy and moral orthodoxy without constant friction with opposing factions. Interaction primarily occurs at the elite political level rather than the grassroots, preserving peace through structural insulation.",
+      "example": "In mid-20th-century Netherlands, a Catholic citizen would be born in a Catholic hospital, attend Catholic primary and secondary schools, join a Catholic labor union, read a Catholic newspaper, vote for the Catholic political party, and socialize exclusively within Catholic sports clubs.",
+      "howToApply": "Recognize when organizational or community conflicts stem from overlapping unmanaged networks; consider decentralizing resources to allow distinct subcultures independent operational space rather than forcing homogenous integration.",
+      "pitfalls": "Extreme pillarization creates echo chambers, breeds mutual distrust through unfamiliarity, and makes social adaptation sluggish when the foundational pillars begin to crumble or secularize.",
+      "origin": "Coined as 'verzuiling' in Dutch sociology to describe the social stabilization of the Netherlands, formalized in academic literature mid-20th century."
+    },
+    {
       "id": "reciprocity-principle",
       "name": "Reciprocity Principle",
       "category": "Social Dynamics",
@@ -5989,12 +6006,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 342,
-    "generated": "2026-12-22",
+    "count": 343,
+    "generated": "2026-12-23",
     "lastAdded": {
-      "name": "Social Baseline Theory",
-      "category": "Relationships",
-      "date": "2026-12-22"
+      "name": "Pillarization",
+      "category": "Social Dynamics",
+      "date": "2026-12-23"
     }
   }
 }
