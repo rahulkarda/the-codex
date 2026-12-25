@@ -5073,6 +5073,23 @@
       "origin": "Popularized by productivity expert Laura Vanderkam in the 2010s."
     },
     {
+      "id": "time-hedging",
+      "name": "Time Hedging",
+      "category": "Money & Time",
+      "tags": [
+        "money",
+        "time",
+        "risk-management",
+        "productivity"
+      ],
+      "oneLiner": "Deliberately trading surplus financial capital to buy back mandatory time, protecting against burnout and time-famine.",
+      "description": "Time hedging is the deliberate practice of using financial resources to delegate, eliminate, or automate low-leverage time commitments, effectively transforming money into discretionary time. Mirroring financial hedging strategies that protect against downside risk, time hedging protects an individual's most non-renewable asset—their attention and lifespan—from being squandered on tasks that yield diminishing returns. By recognizing that time scarcity directly correlates with psychological stress and lower overall life satisfaction, practitioners proactively spend money to insulate their schedules.",
+      "example": "A busy founder making $150 an hour uses a cleaning service that costs $40 an hour to clean their house weekly, effectively buying four hours of deep work or rest for less than their economic output.",
+      "howToApply": "Audit your calendar and task list for the past month. Identify repetitive administrative or domestic tasks that fall below your hourly value or drain your energy, and allocate a specific monthly budget to outsource or automate them.",
+      "pitfalls": "Over-delegating tasks that actually provide grounding, mental clarity, or joy (such as cooking or light maintenance) can alienate you from daily life. Additionally, failing to reinvest the freed-up time into high-value pursuits defeats the financial and psychological trade-off.",
+      "origin": "Popularized in behavioral economics and modern productivity discourse by researchers studying the relationship between time affluence and subjective well-being, such as Dr. Ashley Whillans (2020)."
+    },
+    {
       "id": "time-poverty",
       "name": "Time Poverty",
       "category": "Money & Time",
@@ -6006,12 +6023,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 343,
-    "generated": "2026-12-23",
+    "count": 344,
+    "generated": "2026-12-25",
     "lastAdded": {
-      "name": "Pillarization",
-      "category": "Social Dynamics",
-      "date": "2026-12-23"
+      "name": "Time Hedging",
+      "category": "Money & Time",
+      "date": "2026-12-25"
     }
   }
 }
