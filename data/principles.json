@@ -3663,6 +3663,23 @@
       "origin": "Marshall Rosenberg, formalized in training manuals from 1972 and the book 'Nonviolent Communication: A Language of Life' (1999, 2003)."
     },
     {
+      "id": "phatic-communication",
+      "name": "Phatic Communication",
+      "category": "Communication",
+      "tags": [
+        "communication",
+        "social-bonding",
+        "relationships",
+        "linguistics"
+      ],
+      "oneLiner": "Language used primarily to establish or maintain social relationships rather than to communicate information or ideas.",
+      "description": "Phatic communication refers to utterances that have no informative content but serve a purely social function, such as greeting, maintaining rapport, or filling awkward silences. Coined by anthropologist Bronisław Malinowski, it treats language as a mode of action to build communal bonds rather than an instrument of thought. Small talk, pleasantries like 'how are you?', and comments about the weather are prime examples of this social glue.",
+      "example": "Passing a colleague in the hallway and saying 'Busy day, huh?' while keeping walking, where neither person expects or delivers a literal report on their workload.",
+      "howToApply": "Recognize phatic utterances for what they are—social gestures of inclusion and safety—rather than demanding logical precision or deep analysis from them. Use low-stakes check-ins and greetings intentionally to lower friction and build relational warmth before diving into complex transactional tasks.",
+      "pitfalls": "Mistaking phatic communication for substantive discourse can lead to misaligned expectations or hollow agreements. Furthermore, dismissing it entirely as a waste of time alienates peers who rely on these social rituals to feel psychologically safe and connected.",
+      "origin": "Bronisław Malinowski, 1923, introduced the term in his supplemental essay 'The Problem of Meaning in Primitive Languages'."
+    },
+    {
       "id": "politeness-theory",
       "name": "Politeness Theory",
       "category": "Communication",
@@ -6023,12 +6040,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 344,
-    "generated": "2026-12-25",
+    "count": 345,
+    "generated": "2026-12-26",
     "lastAdded": {
-      "name": "Time Hedging",
-      "category": "Money & Time",
-      "date": "2026-12-25"
+      "name": "Phatic Communication",
+      "category": "Communication",
+      "date": "2026-12-26"
     }
   }
 }
