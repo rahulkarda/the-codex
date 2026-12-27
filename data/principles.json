@@ -2440,6 +2440,23 @@
       "origin": "C. Northcote Parkinson, satirical essay in The Economist, 19 November 1955; expanded in the book Parkinson's Law: The Pursuit of Progress (1958)."
     },
     {
+      "id": "rapid-prototyping-for-knowledge",
+      "name": "Rapid Prototyping for Knowledge",
+      "category": "Productivity",
+      "tags": [
+        "productivity",
+        "learning",
+        "action-bias",
+        "execution"
+      ],
+      "oneLiner": "Building a minimal, functional output of a concept immediately to test understanding rather than passively consuming information.",
+      "description": "Rapid Prototyping for Knowledge shifts the focus of learning from passive input to immediate, tangible output. By forcing yourself to build a working sketch, essay, code snippet, or model of a newly learned concept within a strict time frame, you expose gaps in comprehension and accelerate real retention.",
+      "example": "Instead of reading three chapters on software architecture and taking extensive notes, you spend 30 minutes building a messy, functioning micro-service that implements the core pattern.",
+      "howToApply": "After consuming a dense article or chapter, set a hard 20-minute timer to produce a working artifact—a flowchart, a one-page summary in your own words, or a basic MVP that demonstrates the core mechanic.",
+      "pitfalls": "Can lead to superficial understanding if the prototype is rushed to completion without deep engagement with underlying principles. It is a tool for validation, not a replacement for deep study.",
+      "origin": "Adapted from agile software development and rapid prototyping methodologies applied to cognitive skill acquisition."
+    },
+    {
       "id": "slack-the-necessity-of-buffer",
       "name": "Slack — The Necessity of Buffer",
       "category": "Productivity",
@@ -6040,12 +6057,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 345,
-    "generated": "2026-12-26",
+    "count": 346,
+    "generated": "2026-12-27",
     "lastAdded": {
-      "name": "Phatic Communication",
-      "category": "Communication",
-      "date": "2026-12-26"
+      "name": "Rapid Prototyping for Knowledge",
+      "category": "Productivity",
+      "date": "2026-12-27"
     }
   }
 }
