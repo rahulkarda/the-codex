@@ -3293,6 +3293,23 @@
       "origin": "Metcalfe, J., & Kornell, N. (2007). The pretesting effect: The benefits of failing. Journal of Experimental Psychology: Learning, Memory, and Cognition, 33(2), 406–416."
     },
     {
+      "id": "principle-of-least-effort",
+      "name": "Principle of Least Effort",
+      "category": "Learning",
+      "tags": [
+        "learning",
+        "cognitive-load",
+        "efficiency",
+        "friction"
+      ],
+      "oneLiner": "Learners and information-seekers will naturally choose the path of least cognitive and physical resistance to achieve their goals.",
+      "description": "Originally observed in linguistics and later generalized to human behavior and cognitive psychology, the Principle of Least Effort posits that individuals will adapt their strategies to minimize total estimated work. In learning environments, this means students default to passive methods like rereading or highlighting rather than active recall or problem-solving, because the former feels easier in the short term. Recognizing this tendency allows instructional designers and self-directed learners to structure environments where the path of least resistance aligns with deep, effective learning methods.",
+      "example": "A student has to choose between watching a concise YouTube summary of a textbook chapter (low friction) or solving the end-of-chapter practice problems without looking at the answer key (high friction). Driven by the principle of least effort, the student picks the video, feeling productive while actually retaining very little.",
+      "howToApply": "Redesign your learning environment so that effortful, high-yield behaviors (like flashcards or blank-page retrieval) require fewer steps than passive behaviors. Pre-load your workspace with open workbooks, hide distraction apps behind friction-heavy blockers, and make the 'right way' to study also the easiest one to start.",
+      "pitfalls": "Mistaking behavioral ease for deep comprehension; artificially lowering friction can sometimes remove the desirable difficulties necessary for robust long-term memory encoding. Over-optimizing for low effort can lead to superficial learning if not balanced with rigorous standards.",
+      "origin": "George Kingsley Zipf, 1949 (Human Behavior and the Principle of Least Effort)."
+    },
+    {
       "id": "productive-failure",
       "name": "Productive Failure",
       "category": "Learning",
@@ -6057,12 +6074,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 346,
-    "generated": "2026-12-27",
+    "count": 347,
+    "generated": "2026-12-28",
     "lastAdded": {
-      "name": "Rapid Prototyping for Knowledge",
-      "category": "Productivity",
-      "date": "2026-12-27"
+      "name": "Principle of Least Effort",
+      "category": "Learning",
+      "date": "2026-12-28"
     }
   }
 }
