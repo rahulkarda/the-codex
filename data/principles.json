@@ -1065,6 +1065,23 @@
       "origin": "Developed by U.S. Air Force Colonel John Boyd in the 1970s-80s, drawn from his analysis of Korean War air combat (F-86 vs. MiG-15) and presented in his briefing 'Patterns of Conflict' (1986); never published as a book in his lifetime."
     },
     {
+      "id": "option-generation",
+      "name": "Option Generation",
+      "category": "Decision-Making",
+      "tags": [
+        "decision-making",
+        "problem-solving",
+        "creativity",
+        "cognitive-biases"
+      ],
+      "oneLiner": "Deliberately expanding the set of available alternatives before making a choice to avoid premature convergence and false dichotomies.",
+      "description": "Option Generation is the metacognitive practice of consciously creating multiple distinct alternatives when faced with a problem, rather than defaulting to the first few obvious choices or accepting a binary 'either/or' framing. Research shows decision quality is heavily bounded by the initial set of options considered; by forcing the creation of deeper alternatives, individuals break out of mental tunnels and narrow framing biases. This model shifts the primary effort of decision-making from 'Which option is best?' to 'What are all the possible ways to approach this?'",
+      "example": "A manager facing a struggling employee assumes the only choices are to fire them or absorb the poor performance. By applying Option Generation, they force themselves to list five more alternatives: restructuring the role, moving the employee to a peer team, hiring a temporary contractor to assist, pairing them with a senior mentor, or outsourcing that specific project component.",
+      "howToApply": "When confronted with a choice, explicitly pause and state: 'If none of my current options were available, what else could I do?' Force yourself to generate a minimum of four distinct alternatives before evaluating any of them. Ask 'What would a completely different industry or person do in this situation?'",
+      "pitfalls": "A common misuse is 'analysis paralysis,' where generating options becomes an endless procrastination tool instead of a catalyst for action. Additionally, low-quality or redundant options are sometimes added just to meet an arbitrary quota without expanding genuine strategic range.",
+      "origin": "Rooted in decision analysis and managerial psychology, popularized by Chip Heath and Dan Heath in 'Decisive: How to Make Better Choices in Life and Work' (2013)."
+    },
+    {
       "id": "optionality",
       "name": "Optionality",
       "category": "Decision-Making",
@@ -6074,12 +6091,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 347,
-    "generated": "2026-12-28",
+    "count": 348,
+    "generated": "2026-12-29",
     "lastAdded": {
-      "name": "Principle of Least Effort",
-      "category": "Learning",
-      "date": "2026-12-28"
+      "name": "Option Generation",
+      "category": "Decision-Making",
+      "date": "2026-12-29"
     }
   }
 }
