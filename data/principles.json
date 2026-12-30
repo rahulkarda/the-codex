@@ -5316,6 +5316,23 @@
       "origin": "David Ricardo, 'On the Principles of Political Economy and Taxation' (1817); building on Adam Smith's division of labor (1776)."
     },
     {
+      "id": "deadweight-loss",
+      "name": "Deadweight Loss",
+      "category": "Economics & Incentives",
+      "tags": [
+        "economics",
+        "incentives",
+        "pricing",
+        "efficiency"
+      ],
+      "oneLiner": "Deadweight loss is the reduction in economic surplus resulting from market inefficiencies, taxes, or price controls that prevent mutually beneficial trades.",
+      "description": "When artificial barriers like price ceilings, monopolies, or taxes are introduced into a market, they distort natural price discovery. This prevents transactions that would have occurred under free-market conditions, destroying total economic welfare without transferring value to any other party. The lost value simply vanishes, representing pure economic waste.",
+      "example": "A government imposes a heavy tax on luxury yachts, causing wealthy buyers to purchase fewer boats. While tax revenue increases slightly, boat builders lose jobs and shipyards close, resulting in a net loss of societal wealth that exceeds the tax collected.",
+      "howToApply": "Examine your own pricing, fee structures, or internal resource allocations to ensure you are not creating artificial friction that deters valuable transactions or collaborations.",
+      "pitfalls": "Calculations of deadweight loss often rely on idealized models of perfect competition and elasticities that are difficult to measure precisely in complex real-world environments.",
+      "origin": "Popularized through classical and neoclassical economic theory, formalized by Alfred Marshall in the late 19th century."
+    },
+    {
       "id": "diminishing-returns",
       "name": "Diminishing Returns",
       "category": "Economics & Incentives",
@@ -6091,12 +6108,12 @@
     "Health & Longevity"
   ],
   "meta": {
-    "count": 348,
-    "generated": "2026-12-29",
+    "count": 349,
+    "generated": "2026-12-30",
     "lastAdded": {
-      "name": "Option Generation",
-      "category": "Decision-Making",
-      "date": "2026-12-29"
+      "name": "Deadweight Loss",
+      "category": "Economics & Incentives",
+      "date": "2026-12-30"
     }
   }
 }
